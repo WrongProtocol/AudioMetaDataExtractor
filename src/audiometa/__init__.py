@@ -1,0 +1,1 @@
+"""Audio metadata extraction package."""

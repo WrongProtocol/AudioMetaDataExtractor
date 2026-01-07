@@ -1,0 +1,7 @@
+librosa
+madmom
+essentia
+pyloudnorm
+pandas
+numpy
+openpyxl
